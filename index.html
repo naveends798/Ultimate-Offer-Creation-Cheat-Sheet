@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Offer Creation Cheat Sheet</title>
+    <style>
+        :root {
+            --dark-bg: #1a1a1a;
+            --darker-bg: #121212;
+            --dark-gray: #2d2d2d;
+            --medium-gray: #3d3d3d;
+            --light-gray: #727272;
+            --white: #ffffff;
+            --off-white: #f0f0f0;
+            --orange: #ff6b35;
+            --orange-light: #ff8c5a;
+            --orange-dark: #e54e00;
+            --gradient-dark: linear-gradient(145deg, var(--dark-bg), var(--darker-bg));
+            --gradient-gray: linear-gradient(145deg, var(--dark-gray), var(--medium-gray));
+            --gradient-orange: linear-gradient(145deg, var(--orange), var(--orange-dark));
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--darker-bg);
+            color: var(--off-white);
+            line-height: 1.6;
+            padding: 0;
+            margin: 0;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0;
+        }
+        
+        .header {
+            background: var(--gradient-dark);
+            padding: 40px;
+            border-radius: 0 0 15px 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 40px;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 300px;
+            height: 300px;
+            background: var(--gradient-orange);
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.2;
+            z-index: 0;
+            transform: translate(50%, -50%);
+        }
+        
+        .top-title {
+            text-align: center;
+            padding: 40px 20px 20px;
+            background: var(--gradient-dark);
+            position: relative;
+            z-index: 2;
+        }
+        
+        .top-title h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+            background: var(--gradient-orange);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+        
+        .top-title p {
+            font-size: 1.1rem;
+            color: var(--light-gray);
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+            background: var(--gradient-orange);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+        
+        .header p {
+            font-size: 1.1rem;
+            color: var(--light-gray);
+            max-width: 700px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        section {
+            background: var(--gradient-dark);
+            margin: 30px 20px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        section::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--gradient-orange);
+            border-radius: 5px 0 0 5px;
+        }
+        
+        h2 {
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            color: var(--white);
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100px;
+            height: 3px;
+            background: var(--gradient-orange);
+            border-radius: 3px;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            color: var(--orange);
+            font-weight: 600;
+        }
+        
+        .content-box {
+            background: var(--gradient-gray);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .input-field {
+            position: relative;
+            margin: 15px 0;
+        }
+        
+        .input-field label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--off-white);
+        }
+        
+        .input-field input, 
+        .input-field textarea {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            background: var(--dark-bg);
+            border-radius: 8px;
+            color: var(--white);
+            font-size: 1rem;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+            border-left: 3px solid var(--orange);
+        }
+        
+        .input-field textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        .examples {
+            background: rgba(255, 107, 53, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 3px solid var(--orange);
+        }
+        
+        .examples h4 {
+            color: var(--orange);
+            margin-bottom: 10px;
+        }
+        
+        .examples ul {
+            padding-left: 20px;
+            list-style-type: none;
+        }
+        
+        .examples li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+        }
+        
+        .examples li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--orange);
+        }
+        
+        .instruction {
+            color: var(--light-gray);
+            font-style: italic;
+            font-size: 0.9rem;
+            margin: 5px 0 15px;
+        }
+        
+        .checkbox-item {
+            display: flex;
+            align-items: flex-start;
+            margin: 10px 0;
+        }
+        
+        .checkbox-item input[type="checkbox"] {
+            margin-right: 10px;
+            margin-top: 5px;
+            width: 18px;
+            height: 18px;
+            accent-color: var(--orange);
+        }
+        
+        .two-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .three-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .two-columns,
+            .three-columns {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2.2rem;
+            }
+            
+            section {
+                padding: 20px;
+            }
+        }
+        
+        .objection-box {
+            background: var(--dark-bg);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--light-gray);
+            font-size: 0.9rem;
+        }
+        
+        .highlight {
+            color: var(--orange);
+            font-weight: 600;
+        }
+        
+        .action-box {
+            background: var(--gradient-orange);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            color: var(--white);
+        }
+        
+        .action-box h3 {
+            color: var(--white);
+        }
+        
+        .section-number {
+            display: inline-block;
+            background: var(--orange);
+            color: var(--dark-bg);
+            width: 35px;
+            height: 35px;
+            text-align: center;
+            line-height: 35px;
+            border-radius: 50%;
+            margin-right: 15px;
+            font-weight: 700;
+        }
+        
+        /* Progress bar styles */
+        .progress-container {
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            height: 8px;
+            background: var(--dark-bg);
+        }
+        
+        .progress-bar {
+            height: 8px;
+            background: var(--orange);
+            width: 0%;
+            transition: width 0.1s ease;
+        }
+    </style>
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+    
+    <!-- Moved title to the top -->
+    <div class="top-title">
+        <h1>ULTIMATE OFFER CREATION CHEAT SHEET</h1>
+        <p>A comprehensive framework for creating irresistible offers that convert. Follow this step-by-step guide to craft compelling offers that speak directly to your ideal clients.</p>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+<section style="margin: 30px 20px; background: var(--gradient-gray); padding: 30px; border-radius: 15px; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);">
+    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">🚀 How to Use This Cheat Sheet</h2>
+    <p style="font-size: 1.1rem; color: var(--off-white); line-height: 1.8;">
+        Use this cheat sheet to construct your complete offer by working through each section methodically. Remember that great offers combine:
+    </p>
+    <ul style="margin: 20px 0 0 20px; color: var(--orange); font-size: 1.05rem; line-height: 1.7;">
+        <li>✅ A compelling core solution to a painful problem</li>
+        <li>✅ Value-adding bonuses that overcome objections</li>
+        <li>✅ Risk reversal through strong guarantees</li>
+        <li>✅ Urgency/scarcity elements that prompt action</li>
+        <li>✅ Clear differentiation from competing offers</li>
+    </ul>
+    <p style="font-size: 1.1rem; color: var(--off-white); margin-top: 20px;">
+        The most effective offers are those that feel tailored specifically to your ideal client's unique situation. As you fill in this framework, constantly ask yourself: 
+        <em>"How does this element specifically help MY ideal client achieve their desired outcome faster or more easily?"</em>
+    </p>
+</section>
+        </div>
+        
+        <section>
+            <h2><span class="section-number">1</span>CORE OFFER FUNDAMENTALS</h2>
+            
+            <div class="content-box">
+                <h3>1.1 Your Core Offer Name</h3>
+                
+                <div class="input-field">
+                    <label>Your Core Offer Name:</label>
+                    <input type="text" placeholder="Enter your offer name here...">
+                </div>
+                
+                <p class="instruction">[Create a compelling name that suggests transformation, expertise, or a proven system]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>The Revenue Acceleration Blueprint</li>
+                        <li>6-Figure Agency Formula</li>
+                        <li>The Client Attraction System</li>
+                        <li>Profit Maximizer Method</li>
+                    </ul>
+                </div>
+                
+                <div class="input-field">
+                    <label>My Offer Name Ideas:</label>
+                    <input type="text" placeholder="Idea #1">
+                    <input type="text" placeholder="Idea #2">
+                    <input type="text" placeholder="Idea #3">
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>1.2 Problem Identification</h3>
+                
+                <div class="input-field">
+                    <label>The #1 Problem Your Offer Solves:</label>
+                    <input type="text" placeholder="Describe the main problem your offer solves...">
+                </div>
+                
+                <p class="instruction">[Be specific about the exact pain point your target audience experiences]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>Struggling to get high-ticket clients consistently</li>
+                        <li>Inability to scale beyond $10K/month</li>
+                        <li>Spending too much on ads without ROI</li>
+                        <li>Feeling overwhelmed with too many ineffective strategies</li>
+                    </ul>
+                </div>
+                
+                <div class="input-field">
+                    <label>My Audience's Core Problems:</label>
+                    <input type="text" placeholder="Problem #1">
+                    <input type="text" placeholder="Problem #2">
+                    <input type="text" placeholder="Problem #3">
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>1.3 Unique Solution Approach</h3>
+                
+                <div class="input-field">
+                    <label>Your Unique Approach/Method:</label>
+                    <input type="text" placeholder="Describe your solution approach...">
+                </div>
+                
+                <p class="instruction">[What makes your solution different? Consider frameworks, methodologies, or step-by-step systems]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>The R.E.S.U.L.T.S. Framework (create an acronym)</li>
+                        <li>The 3-Step High-Ticket Client Acquisition System</li>
+                        <li>The Counterintuitive Lead Generation Method</li>
+                    </ul>
+                </div>
+                
+                <div class="input-field">
+                    <label>My Unique Solution Approach:</label>
+                    <textarea placeholder="Describe in detail what makes your solution unique..."></textarea>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>1.4 Transformation Promise</h3>
+                
+                <div class="input-field">
+                    <label>The End Result/Transformation:</label>
+                    <input type="text" placeholder="What transformation will clients experience?">
+                </div>
+                
+                <p class="instruction">[What specific outcome will your client achieve? Be concrete and measurable]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>Land 3-5 high-ticket clients per month without paid ads</li>
+                        <li>Scale to $25K monthly revenue within 90 days</li>
+                        <li>Build a 7-figure agency with just 3 team members</li>
+                        <li>Create a fully automated lead generation system that works while you sleep</li>
+                    </ul>
+                </div>
+                
+                <div class="input-field">
+                    <label>My Transformation Promise:</label>
+                    <textarea placeholder="Detail the exact transformation your clients will experience..."></textarea>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="section-number">2</span>OFFER STRUCTURE & PRICING</h2>
+            
+            <div class="content-box">
+                <h3>2.1 Core Offer Components</h3>
+                
+                <div class="input-field">
+                    <label>List the main deliverables of your core offer:</label>
+                    <input type="text" placeholder="Component #1">
+                    <input type="text" placeholder="Component #2">
+                    <input type="text" placeholder="Component #3">
+                    <input type="text" placeholder="Component #4">
+                    <input type="text" placeholder="Component #5">
+                </div>
+                
+                <p class="instruction">[Include a mix of content types: modules, coaching, templates, resources]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>6-Module Implementation Program</li>
+                        <li>Weekly Group Coaching Calls (12 weeks)</li>
+                        <li>Done-for-You Templates & Swipe Files</li>
+                        <li>Private Community Access</li>
+                        <li>Strategy Session with Team Expert</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>2.2 Pricing Strategy</h3>
+                
+                <div class="two-columns">
+                    <div class="input-field">
+                        <label>List Price (Perceived Value):</label>
+                        <input type="text" placeholder="$">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Actual Offer Price:</label>
+                        <input type="text" placeholder="$">
+                    </div>
+                </div>
+                
+                <h4 style="margin-top: 20px;">Payment Plan Options:</h4>
+                <div class="two-columns">
+                    <div class="input-field">
+                        <label>Single Pay:</label>
+                        <input type="text" placeholder="$">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Payment Plan:</label>
+                        <div style="display:flex; gap: 10px;">
+                            <input type="text" placeholder="$" style="width: 45%">
+                            <span style="line-height: 48px;">×</span>
+                            <input type="text" placeholder="# payments" style="width: 45%">
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="instruction">[Create a significant gap between perceived value and actual price to establish value]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>List Price: $5,997 → Offer Price: $1,997</li>
+                        <li>List Price: $2,997 → Offer Price: $997 (or 3 payments of $397)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>2.3 Price Justification</h3>
+                
+                <div class="input-field">
+                    <label>How will you justify your price? What ROI can clients expect?</label>
+                    <textarea placeholder="Describe the ROI and value justification..."></textarea>
+                </div>
+                
+                <p class="instruction">[Calculate specific ROI or value metrics that make your price seem minimal]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>"Just one client at $3K means the program pays for itself"</li>
+                        <li>"Saving 10 hours per week at your hourly rate of $X equals $Y in savings"</li>
+                        <li>"Reducing ad spend by just 20% will save you $X per month"</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="section-number">3</span>VALUE AMPLIFIERS (BONUSES)</h2>
+            
+            <div class="content-box">
+                <h3>3.1 Fast-Action Bonus</h3>
+                
+                <div class="input-field">
+                    <label>Name:</label>
+                    <input type="text" placeholder="Fast-action bonus name">
+                </div>
+                
+                <div class="input-field">
+                    <label>Value:</label>
+                    <input type="text" placeholder="$">
+                </div>
+                
+                <div class="input-field">
+                    <label>Description:</label>
+                    <textarea placeholder="Describe what this bonus includes..."></textarea>
+                </div>
+                
+                <p class="instruction">[Create urgency with something extremely valuable that's only available for fast action]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>60-Minute 1:1 Strategy Session ($997 value)</li>
+                        <li>Competitor Analysis Tool ($497 value)</li>
+                        <li>VIP Day Pass to Annual Conference ($1,997 value)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>3.2 Implementation Bonuses (2-3)</h3>
+                
+                <div style="background: var(--dark-bg); padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+                    <h4>Bonus #1:</h4>
+                    <div class="input-field">
+                        <label>Name:</label>
+                        <input type="text" placeholder="Bonus name">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Value:</label>
+                        <input type="text" placeholder="$">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Description:</label>
+                        <textarea placeholder="Describe what this bonus includes..."></textarea>
+                    </div>
+                </div>
+                
+                <div style="background: var(--dark-bg); padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+                    <h4>Bonus #2:</h4>
+                    <div class="input-field">
+                        <label>Name:</label>
+                        <input type="text" placeholder="Bonus name">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Value:</label>
+                        <input type="text" placeholder="$">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Description:</label>
+                        <textarea placeholder="Describe what this bonus includes..."></textarea>
+                    </div>
+                </div>
+                
+                <div style="background: var(--dark-bg); padding: 20px; border-radius: 8px;">
+                    <h4>Bonus #3:</h4>
+                    <div class="input-field">
+                        <label>Name:</label>
+                        <input type="text" placeholder="Bonus name">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Value:</label>
+                        <input type="text" placeholder="$">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Description:</label>
+                        <textarea placeholder="Describe what this bonus includes..."></textarea>
+                    </div>
+                </div>
+                
+                <p class="instruction" style="margin-top: 20px;">[Create bonuses that overcome objections and accelerate implementation]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>Swipe File of 50+ High-Converting Email Templates ($497 value)</li>
+                        <li>Client Acquisition Script Library ($297 value)</li>
+                        <li>Tech Setup Walkthrough Videos ($397 value)</li>
+                        <li>Social Media Content Calendar ($297 value)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>3.3 Unexpected "Wow" Bonus</h3>
+                
+                <div class="input-field">
+                    <label>Name:</label>
+                    <input type="text" placeholder="'Wow' bonus name">
+                </div>
+                
+                <div class="input-field">
+                    <label>Value:</label>
+                    <input type="text" placeholder="$">
+                </div>
+                
+                <div class="input-field">
+                    <label>Description:</label>
+                    <textarea placeholder="Describe what makes this bonus special..."></textarea>
+                </div>
+                
+                <p class="instruction">[Add something surprising that competitors don't offer and clients wouldn't expect]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>Access to Private Rolodex of Service Providers ($997 value)</li>
+                        <li>Lifetime Updates to All Templates ($497 value)</li>
+                        <li>Quarterly Strategy Adjustment Sessions ($1,997 value)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="section-number">4</span>RISK REVERSAL & GUARANTEES</h2>
+            
+            <div class="content-box">
+                <h3>4.1 Primary Guarantee</h3>
+                
+                <div class="input-field">
+                    <label>Guarantee Type:</label>
+                    <input type="text" placeholder="Type of guarantee">
+                </div>
+                
+                <div class="input-field">
+                    <label>Duration:</label>
+                    <input type="text" placeholder="Length of guarantee period">
+                </div>
+                
+                <div class="input-field">
+                    <label>Specific Terms:</label>
+                    <textarea placeholder="Describe the exact terms of your guarantee..."></textarea>
+                </div>
+                
+                <p class="instruction">[Create a guarantee that addresses the biggest fear/risk for your client]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>30-Day 100% Money-Back Guarantee</li>
+                        <li>60-Day Implementation Guarantee</li>
+                        <li>"Get a Client in 30 Days or Get Your Money Back" Guarantee</li>
+                        <li>"Double Your Investment" Guarantee</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>4.2 Secondary Assurance</h3>
+                
+                <div class="input-field">
+                    <label>Additional Risk Reversal:</label>
+                    <textarea placeholder="Describe any additional assurances you offer..."></textarea>
+                </div>
+                
+                <p class="instruction">[Offer something beyond the standard guarantee that shows your confidence]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>"If you implement the system and don't see results, I'll personally review your work and create a custom plan"</li>
+                        <li>"Implement for 60 days, and if you don't see results, get an additional 30 days of coaching free"</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="section-number">5</span>SCARCITY & URGENCY ELEMENTS</h2>
+            
+            <div class="content-box">
+                <h3>5.1 Time-Based Urgency</h3>
+                
+                <div class="input-field">
+                    <label>Offer Deadline:</label>
+                    <input type="text" placeholder="When does this offer expire?">
+                </div>
+                
+                <div class="input-field">
+                    <label>Price Increase Details:</label>
+                    <input type="text" placeholder="How much will the price increase?">
+                </div>
+                
+                <p class="instruction">[Specify exactly when the offer ends or price increases]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>"This price expires on [date] at midnight PST"</li>
+                        <li>"Price increases by $500 after the timer expires"</li>
+                        <li>"Early-bird pricing ends in 48 hours"</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>5.2 Quantity-Based Scarcity</h3>
+                
+                <div class="input-field">
+                    <label>Limited Spots Available:</label>
+                    <input type="text" placeholder="How many spots/units are available?">
+                </div>
+                
+                <div class="input-field">
+                    <label>Reason for Limitation:</label>
+                    <textarea placeholder="Why are you limiting availability?"></textarea>
+                </div>
+                
+                <p class="instruction">[Explain why you're limiting the number of clients/customers]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>"Limited to 20 clients to ensure quality coaching"</li>
+                        <li>"Only 50 licenses available in this batch"</li>
+                        <li>"First 15 clients get additional 1:1 support"</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="section-number">6</span>OBJECTION HANDLING</h2>
+            
+            <div class="content-box">
+                <h3>6.1 Common Objections</h3>
+                
+                <p>List the top 3-5 objections prospects might have:</p>
+                
+                <div class="objection-box">
+                    <div class="input-field">
+                        <label>Objection #1:</label>
+                        <input type="text" placeholder="What objection might they have?">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Counter:</label>
+                        <textarea placeholder="How will you address this objection?"></textarea>
+                    </div>
+                </div>
+                
+                <div class="objection-box">
+                    <div class="input-field">
+                        <label>Objection #2:</label>
+                        <input type="text" placeholder="What objection might they have?">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Counter:</label>
+                        <textarea placeholder="How will you address this objection?"></textarea>
+                    </div>
+                </div>
+                
+                <div class="objection-box">
+                    <div class="input-field">
+                        <label>Objection #3:</label>
+                        <input type="text" placeholder="What objection might they have?">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Counter:</label>
+                        <textarea placeholder="How will you address this objection?"></textarea>
+                    </div>
+                </div>
+                
+                <div class="objection-box">
+                    <div class="input-field">
+                        <label>Objection #4:</label>
+                        <input type="text" placeholder="What objection might they have?">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Counter:</label>
+                        <textarea placeholder="How will you address this objection?"></textarea>
+                    </div>
+                </div>
+                
+                <div class="objection-box">
+                    <div class="input-field">
+                        <label>Objection #5:</label>
+                        <input type="text" placeholder="What objection might they have?">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Counter:</label>
+                        <textarea placeholder="How will you address this objection?"></textarea>
+                    </div>
+                </div>
+                
+                <p class="instruction">[Anticipate and address common concerns directly in your offer]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li><strong>Objection:</strong> "I don't have time for this right now."<br><strong>Counter:</strong> "The system only requires 3 hours per week, and includes time-saving templates."</li>
+                        <li><strong>Objection:</strong> "I've tried similar programs before."<br><strong>Counter:</strong> "Unlike other programs, we focus on [specific difference] and provide [unique support element]."</li>
+                        <li><strong>Objection:</strong> "It's too expensive for me right now."<br><strong>Counter:</strong> "Consider that just one new client at $X will cover the entire investment, and our payment plan makes it just $Y per day."</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="section-number">7</span>OFFER PRESENTATION CHECKLIST</h2>
+            
+            <div class="content-box">
+                <h3>7.1 Offer Page/Presentation Structure</h3>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check1">
+                    <label for="check1">Attention-grabbing headline focusing on transformation</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check2">
+                    <label for="check2">Story element (your journey or client case study)</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check3">
+                    <label for="check3">Problem amplification (what happens if not solved)</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check4">
+                    <label for="check4">Solution introduction (your unique approach)</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check5">
+                    <label for="check5">Proof elements (testimonials, case studies, results)</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check6">
+                    <label for="check6">Offer breakdown (core components)</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check7">
+                    <label for="check7">Value stack (bonuses with individual values)</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check8">
+                    <label for="check8">Total value calculation vs. actual price</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check9">
+                    <label for="check9">Guarantee/risk reversal</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check10">
+                    <label for="check10">Urgency/scarcity elements</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check11">
+                    <label for="check11">FAQ section addressing objections</label>
+                </div>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check12">
+                    <label for="check12">Clear call-to-action</label>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>7.2 Key Phrases to Include</h3>
+                
+                <p class="instruction">[Circle the phrases you'll use in your offer]</p>
+                
+                <div style="background: var(--dark-bg); padding: 20px; border-radius: 8px;">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase1">
+                        <label for="phrase1">"You'll discover a counterintuitive approach to..."</label>
+                    </div>
+                    
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase2">
+                        <label for="phrase2">"Even if you've tried everything else and failed..."</label>
+                    </div>
+                    
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase3">
+                        <label for="phrase3">"This works even if you..."</label>
+                    </div>
+                    
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase4">
+                        <label for="phrase4">"Without needing to..."</label>
+                    </div>
+                    
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase5">
+                        <label for="phrase5">"In just X days/weeks, you'll be able to..."</label>
+                    </div>
+                    
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase6">
+                        <label for="phrase6">"The total value is $X, but today you'll get everything for just..."</label>
+                    </div>
+                    
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase7">
+                        <label for="phrase7">"I'm taking all the risk here because..."</label>
+                    </div>
+                    
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase8">
+                        <label for="phrase8">"This is perfect for you if..."</label>
+                    </div>
+                    
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase9">
+                        <label for="phrase9">"This is NOT for you if..."</label>
+                    </div>
+                    
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="phrase10">
+                        <label for="phrase10">"Here's what happens after you register..."</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="section-number">8</span>OFFER CREATION WORKSHEET</h2>
+            
+            <div class="content-box">
+                <h3>8.1 Your Ideal Client Profile</h3>
+                
+                <div class="input-field">
+                    <label>Who is this offer PERFECT for?</label>
+                    <textarea placeholder="Describe your ideal client in detail..."></textarea>
+                </div>
+                
+                <p class="instruction">[Be very specific about demographics, psychographics, situation]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>"Agency owners doing $10-30K/month who want to scale without hiring more team members"</li>
+                        <li>"Health coaches struggling to fill their client roster consistently"</li>
+                        <li>"E-commerce store owners with at least $50K annual revenue who want to increase average order value"</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>8.2 Your Offer's Unique Selling Proposition</h3>
+                
+                <div class="input-field">
+                    <label>What makes your offer truly unique? What's your "secret sauce"?</label>
+                    <textarea placeholder="Describe your USP in detail..."></textarea>
+                </div>
+                
+                <p class="instruction">[Identify the 1-3 elements that truly differentiate your offer]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>"The only program that combines mindset coaching with technical implementation"</li>
+                        <li>"Our proprietary XYZ Framework that consistently generates 2-3X more leads than traditional methods"</li>
+                        <li>"The only system built specifically for [niche] that addresses [specific challenge]"</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>8.3 Offer Timeline & Delivery Method</h3>
+                
+                <div class="input-field">
+                    <label>Duration of Program/Product:</label>
+                    <input type="text" placeholder="How long does your program or service last?">
+                </div>
+                
+                <div class="input-field">
+                    <label>Delivery Format(s):</label>
+                    <input type="text" placeholder="How will you deliver your offer?">
+                </div>
+                
+                <p class="instruction">[Specify how and when clients will receive each element of your offer]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>"8-week program with modules released weekly"</li>
+                        <li>"Immediate access to all materials + 12 weeks of live support"</li>
+                        <li>"6-month implementation journey with monthly masterminds"</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="section-number">9</span>OFFER OPTIMIZATION</h2>
+            
+            <div class="content-box">
+                <h3>9.1 Split Test Ideas</h3>
+                
+                <div class="input-field">
+                    <label>What elements could you test to improve conversion?</label>
+                    <input type="text" placeholder="Test idea #1">
+                    <input type="text" placeholder="Test idea #2">
+                    <input type="text" placeholder="Test idea #3">
+                </div>
+                
+                <p class="instruction">[Identify 2-3 variables you could test to improve your offer]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>Test different bonus packages</li>
+                        <li>Test 30-day vs. 60-day guarantee</li>
+                        <li>Test different price points</li>
+                        <li>Test payment plan structures</li>
+                        <li>Test different offer names</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>9.2 Offer Evolution Plan</h3>
+                
+                <div class="input-field">
+                    <label>How could you evolve this offer in the future?</label>
+                    <input type="text" placeholder="Evolution idea #1">
+                    <input type="text" placeholder="Evolution idea #2">
+                    <input type="text" placeholder="Evolution idea #3">
+                </div>
+                
+                <p class="instruction">[Plan how your offer could be improved or expanded]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>Add a VIP tier with more 1:1 support</li>
+                        <li>Create an agency/done-for-you version</li>
+                        <li>Add a certification component</li>
+                        <li>Create a mastermind upsell</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="section-number">10</span>LAUNCH STRATEGY</h2>
+            
+            <div class="content-box">
+                <h3>10.1 Pre-Launch Warming</h3>
+                
+                <div class="input-field">
+                    <label>Content Pieces to Create:</label>
+                    <input type="text" placeholder="Content piece #1">
+                    <input type="text" placeholder="Content piece #2">
+                    <input type="text" placeholder="Content piece #3">
+                    <input type="text" placeholder="Content piece #4">
+                    <input type="text" placeholder="Content piece #5">
+                </div>
+                
+                <p class="instruction">[Plan content that primes your audience for the offer]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>Case study video with recent success story</li>
+                        <li>Free training webinar teaching one core concept</li>
+                        <li>Checklist download related to main problem</li>
+                        <li>Myth-busting social media series</li>
+                        <li>Behind-the-scenes look at offer creation</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content-box">
+                <h3>10.2 Launch Sequence</h3>
+                
+                <div class="input-field">
+                    <label>Outline your launch sequence:</label>
+                    <div style="display: flex; margin-bottom: 10px;">
+                        <div style="width: 80px; line-height: 48px; font-weight: 600;">Day 1:</div>
+                        <input type="text" placeholder="What happens on day 1?">
+                    </div>
+                    <div style="display: flex; margin-bottom: 10px;">
+                        <div style="width: 80px; line-height: 48px; font-weight: 600;">Day 2:</div>
+                        <input type="text" placeholder="What happens on day 2?">
+                    </div>
+                    <div style="display: flex; margin-bottom: 10px;">
+                        <div style="width: 80px; line-height: 48px; font-weight: 600;">Day 3:</div>
+                        <input type="text" placeholder="What happens on day 3?">
+                    </div>
+                    <div style="display: flex; margin-bottom: 10px;">
+                        <div style="width: 80px; line-height: 48px; font-weight: 600;">Day 4:</div>
+                        <input type="text" placeholder="What happens on day 4?">
+                    </div>
+                    <div style="display: flex;">
+                        <div style="width: 80px; line-height: 48px; font-weight: 600;">Day 5:</div>
+                        <input type="text" placeholder="What happens on day 5?">
+                    </div>
+                </div>
+                
+                <p class="instruction">[Map out each step of your launch]</p>
+                
+                <div class="examples">
+                    <h4>Examples:</h4>
+                    <ul>
+                        <li>Day 1: Announce registration opening + early bird bonus</li>
+                        <li>Day 2: Share success story + testimonial</li>
+                        <li>Day 3: FAQ video/email addressing common concerns</li>
+                        <li>Day 4: Last chance reminder + scarcity element</li>
+                        <li>Day 5: Final hours + additional bonus</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+       
+    </div>
+
+<div style="text-align:center; margin: 30px;">
+  <button onclick="saveInputs()" style="padding: 10px 20px; font-size: 1.1rem; background: #ff6b35; color: white; border: none; border-radius: 6px; cursor: pointer;">💾 Save My Progress</button>
+</div>
+
+<div style="text-align:center; margin-top: 10px;">
+  <button onclick="downloadAsText()" style="padding: 10px 20px; font-size: 1.1rem; background: #3d3d3d; color: white; border: none; border-radius: 6px; cursor: pointer;">⬇️ Download My Answers (.txt)</button>
+</div>
+
+<script>
+  function saveInputs() {
+    const inputs = document.querySelectorAll('input, textarea');
+    inputs.forEach((el, i) => {
+      const key = `field-${i}`;
+      localStorage.setItem(key, el.value);
+    });
+    alert('Your progress has been saved!');
+  }
+
+  function loadInputs() {
+    const inputs = document.querySelectorAll('input, textarea');
+    inputs.forEach((el, i) => {
+      const key = `field-${i}`;
+      const savedValue = localStorage.getItem(key);
+      if (savedValue !== null) {
+        el.value = savedValue;
+      }
+    });
+  }
+
+  function downloadAsText() {
+    const inputs = document.querySelectorAll('input, textarea');
+    let textContent = '=== Ultimate Offer Creation Cheat Sheet ===\n\n';
+    inputs.forEach((el, i) => {
+      const label = el.closest('.input-field')?.querySelector('label')?.textContent || `Field ${i + 1}`;
+      const value = el.value.trim();
+      if (value) {
+        textContent += `${label}:\n${value}\n\n`;
+      }
+    });
+    const blob = new Blob([textContent], { type: 'text/plain' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'Offer-Creation-Cheat-Sheet.txt';
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  // Update scroll progress bar
+  window.addEventListener('scroll', function() {
+    let scrollTop = window.scrollY;
+    let docHeight = document.body.offsetHeight - window.innerHeight;
+    let scrollPercent = (scrollTop / docHeight) * 100;
+    document.getElementById('progressBar').style.width = scrollPercent + '%';
+  });
+
+  window.addEventListener('DOMContentLoaded', loadInputs);
+</script>
+
+</body>
+</html>
